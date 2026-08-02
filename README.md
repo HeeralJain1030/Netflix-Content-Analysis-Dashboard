@@ -272,7 +272,7 @@ The Power BI dashboard for this project is currently under development.
 
 # 👨‍💻 Author
 
-**Gitansh Soni**
+**Heeral jain**
 
 Aspiring Data Analyst | AI/ML Enthusiast
 
